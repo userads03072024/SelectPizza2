@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F8EBE3</color>
+    <color name="splash_white">#FFFFFF</color>
+    <color name="splash_peach">#F7E8DE</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#555555</color>
+    <color name="text_muted">#B0B0B0</color>
+    <color name="add_button">#6FD4FA</color>
+    <color name="size_active">#000000</color>
+    <color name="size_inactive">#FFFFFF</color>
+    <color name="qty_bg">#F3E4DA</color>
+    <color name="error">#E53935</color>
+</resources>
